@@ -1,15 +1,14 @@
-Welcome to the Drifter wiki!
+# Welcome to the Drifter wiki!
 
-Tables of content:
-* Quick Setup Guide
-* Installation
-* Setup
+Tables of contents
 
-* [Engine Component Setup](docs/CONTRIBUTING.md)
-* [Clutch Component Setup](docs/CONTRIBUTING.md)
-* [Gearbox Component Setup](docs/CONTRIBUTING.md)
-* [Axle Component Setup](docs/CONTRIBUTING.md)
-* [Wheel Behaviour Setup](docs/CONTRIBUTING.md)
-
-* Misc
+1. [Quick Setup Guide](docs/CONTRIBUTING.md)
+2. [Installation](docs/CONTRIBUTING.md)
+3. [Setup](docs/CONTRIBUTING.md)
+    1. [Engine Component Setup](docs/CONTRIBUTING.md)
+    2. [Clutch Component Setup](docs/CONTRIBUTING.md)
+    3. [Gearbox Component Setup](docs/CONTRIBUTING.md)
+    4. [Axle Component Setup](docs/CONTRIBUTING.md)
+    5. [Wheel Behaviour Setup](docs/CONTRIBUTING.md)
+4. [Misc](docs/CONTRIBUTING.md)
 
