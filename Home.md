@@ -2,13 +2,13 @@
 
 Tables of contents
 
-1. [Quick Setup Guide](docs/CONTRIBUTING.md)
-2. [Installation](docs/CONTRIBUTING.md)
-3. [Setup](docs/CONTRIBUTING.md)
-    1. [Engine Component Setup](Engine Component Setup)
-    2. [Clutch Component Setup](docs/CONTRIBUTING.md)
-    3. [Gearbox Component Setup](docs/CONTRIBUTING.md)
-    4. [Axle Component Setup](docs/CONTRIBUTING.md)
-    5. [Wheel Behaviour Setup](docs/CONTRIBUTING.md)
-4. [Misc](docs/CONTRIBUTING.md)
+1. [Quick Setup Guide](wiki/Quick-Setup-Guide-Setup)
+2. [Installation](wiki/Installation)
+3. [Setup](wiki/Setup)
+    1. [Engine Component Setup](wiki/Engine-Component-Setup)
+    2. [Clutch Component Setup](wiki/Clutch-Component-Setup)
+    3. [Gearbox Component Setup](wiki/Gearbox-Component-Setup)
+    4. [Axle Component Setup](wiki/Axle -Component-Setup)
+    5. [Wheel Behaviour Setup](wiki/Wheel-Behaviour -Setup)
+4. [Misc](wiki/Misc)
 
