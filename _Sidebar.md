@@ -1,6 +1,6 @@
 Tables of contents
 
-1. [Overrview](wiki/Home)
+1. [Overrview](../wiki/Home)
 2. [Quick Setup Guide](../wiki/Quick-Setup-Guide)
 3. [Installation](../wiki/Installation)
 4. [Setup](../wiki/Setup)
